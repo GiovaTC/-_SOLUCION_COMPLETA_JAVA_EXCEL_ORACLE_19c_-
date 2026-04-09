@@ -63,5 +63,5 @@ public class Controlador {
         } catch (Exception ex) {
             JOptionPane.showMessageDialog(null, "Error al sumar/guardar");
         }
-    }   
+    }
 }
