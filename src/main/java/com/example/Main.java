@@ -1,4 +1,4 @@
-package com.example;
+/*package com.example;
 
 import com.example.vista.Vista;
 import com.example.controlador.Controlador;
@@ -10,4 +10,4 @@ public class Main {
 
         vista.setVisible(true);
     }
-}   
+}*/
