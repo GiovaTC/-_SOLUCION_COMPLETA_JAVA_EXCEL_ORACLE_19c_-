@@ -29,4 +29,4 @@ public class Vista extends JFrame {
         add(new JScrollPane(tabla), BorderLayout.CENTER);
         add(panel, BorderLayout.SOUTH);
     }
-}   
+}
