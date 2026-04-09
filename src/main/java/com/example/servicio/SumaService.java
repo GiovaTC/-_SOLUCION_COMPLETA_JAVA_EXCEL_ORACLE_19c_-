@@ -9,4 +9,4 @@ public class SumaService {
     public void guardarResultado(double total) throws Exception {
         dao.registrarSuma(total);
     }
-}   
+}
