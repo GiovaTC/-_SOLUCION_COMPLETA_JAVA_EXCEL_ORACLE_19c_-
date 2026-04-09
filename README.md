@@ -1,7 +1,9 @@
 # -_SOLUCION_COMPLETA_JAVA_EXCEL_ORACLE_19c_- :.
 📊 SOLUCIÓN COMPLETA – JAVA + EXCEL + ORACLE 19c:
 
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/a2ff3d8c-1238-4cfa-8f0b-1a6afcd10bc8" />  
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/a2ff3d8c-1238-4cfa-8f0b-1a6afcd10bc8" />    
+
+<img width="2551" height="1079" alt="image" src="https://github.com/user-attachments/assets/832fb01e-9406-4b7f-9006-afe65671f896" />        
 
 ```
 
